@@ -1,0 +1,65 @@
+[env]
+TERM = "xterm-256color"
+
+[window]
+decorations = "Full"
+dynamic_title = false
+title = ""
+
+[window.padding]
+x = 3
+y = 3
+
+[scrolling]
+history = 10000
+
+[font]
+builtin_box_drawing = true
+size = 10
+
+[font.normal]
+family = "Comic Mono"
+style = "Regular"
+
+[font.bold]
+family = "Comic Mono"
+style = "Bold"
+
+[font.italic]
+family = "Comic Mono"
+style = "Italic"
+
+[font.offset]
+x = 0
+y = -1
+
+[font.glyph_offset]
+y = -2
+
+[colors.primary]
+background = "#202020"
+foreground = "#d0d0d0"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#202020"
+
+[colors.normal]
+black = "#202020"
+red = "#8a8a8a"
+green = "#8a8a8a"
+yellow = "#a8a8a8"
+blue = "#959595"
+magenta = "#959595"
+cyan = "#b0b0b0"
+white = "#d0d0d0"
+
+[colors.bright]
+black = "#8a8a8a"
+red = "#8c8c8c"
+green = "#aaaaaa"
+yellow = "#c8c8c8"
+blue = "#9a9a9a"
+magenta = "#b5b5b5"
+cyan = "#d0d0d0"
+white = "#ffffff"

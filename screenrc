@@ -1,0 +1,14 @@
+termcapinfo * 'Co#0:pa#0'
+term vt100
+attrcolor b ".I"
+
+startup_message off
+vbell off
+hardstatus off
+caption off
+
+defscrollback 10000
+maptimeout 5
+
+bind c screen 0
+bind ^c screen 0
